@@ -1,0 +1,38 @@
+{
+  "vogue.de Fides": {
+    "detectors": [
+      {
+        "presentMatcher": [
+          {
+            "type": "url",
+            "url": "https://www.vogue.de/"
+          },
+          {
+            "type": "css",
+            "target": {
+              "selector": "#fides-banner"
+            }
+          }
+        ],
+        "showingMatcher": {
+          "type": "css",
+          "target": {
+            "selector": "#fides-banner",
+            "displayFilter": true
+          }
+        }
+      }
+    ],
+    "methods": [
+      {
+        "name": "DO_CONSENT",
+        "action": {
+          "type": "click",
+          "target": {
+            "selector": "#fides-reject-all-button"
+          }
+        }
+      }
+    ]
+  }
+}
