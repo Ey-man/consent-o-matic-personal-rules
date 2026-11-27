@@ -5,7 +5,7 @@
         "presentMatcher": [
           {
             "type": "url",
-            "url": "https://www.vogue.de/"
+            "url": "www.vogue.de"
           },
           {
             "type": "css",
