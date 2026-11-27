@@ -34,5 +34,127 @@
         }
       }
     ]
+  },
+  "AD Magazin Fides": {
+    "detectors": [
+      {
+        "presentMatcher": [
+          {
+            "type": "url",
+            "url": "ad-magazin.de"
+          },
+          {
+            "type": "css",
+            "target": {
+              "selector": "#fides-banner"
+            }
+          }
+        ],
+        "showingMatcher": {
+          "type": "css",
+          "target": {
+            "selector": "#fides-banner",
+            "displayFilter": true
+          }
+        }
+      }
+    ],
+    "methods": [
+      {
+        "name": "DO_CONSENT",
+        "action": {
+          "type": "click",
+          "target": {
+            "selector": "#fides-reject-all-button",
+            "displayFilter": true
+          }
+        }
+      }
+    ]
+  },
+  "ÖKO-TEST Sourcepoint Cookie Manager": {
+    "detectors": [
+      {
+        "presentMatcher": [
+          {
+            "type": "url",
+            "url": "www.oekotest.de"
+          },
+          {
+            "type": "css",
+            "target": {
+              "selector": "a",
+              "textFilter": "Cookie Manager",
+              "iframeFilter": true,
+              "displayFilter": true
+            }
+          }
+        ],
+        "showingMatcher": {
+          "type": "css",
+          "target": {
+            "selector": "a",
+            "textFilter": "Cookie Manager",
+            "iframeFilter": true,
+            "displayFilter": true
+          }
+        }
+      }
+    ],
+    "methods": [
+      {
+        "name": "UTILITY",
+        "action": {
+          "type": "click",
+          "target": {
+            "selector": "a",
+            "textFilter": "Cookie Manager",
+            "iframeFilter": true,
+            "displayFilter": true
+          }
+        }
+      }
+    ]
+  },
+  "ÖKO-TEST Sourcepoint Ablehnung": {
+    "detectors": [
+      {
+        "presentMatcher": [
+          {
+            "type": "url",
+            "url": "www.oekotest.de"
+          },
+          {
+            "type": "css",
+            "target": {
+              "selector": "button.sp_choice_type_REJECT_ALL",
+              "iframeFilter": true
+            }
+          }
+        ],
+        "showingMatcher": {
+          "type": "css",
+          "target": {
+            "selector": "button.sp_choice_type_REJECT_ALL",
+            "iframeFilter": true,
+            "displayFilter": true
+          }
+        }
+      }
+    ],
+    "methods": [
+      {
+        "name": "DO_CONSENT",
+        "action": {
+          "type": "click",
+          "target": {
+            "selector": "button.sp_choice_type_REJECT_ALL",
+            "textFilter": "Nicht zustimmen",
+            "iframeFilter": true,
+            "displayFilter": true
+          }
+        }
+      }
+    ]
   }
 }
