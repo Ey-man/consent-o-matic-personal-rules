@@ -71,5 +71,62 @@
         }
       }
     ]
+  },
+  "ZDFheute": {
+    "detectors": [
+      {
+        "presentMatcher": [
+          {
+            "type": "url",
+            "url": "zdfheute.de"
+          },
+          {
+            "type": "css",
+            "parent": {
+              "selector": "[role=\"dialog\"]",
+              "textFilter": "Deine Datenschutz-Einstellungen",
+              "displayFilter": true
+            },
+            "target": {
+              "selector": "button",
+              "textFilter": "Ablehnen",
+              "displayFilter": true
+            }
+          }
+        ],
+        "showingMatcher": {
+          "type": "css",
+          "parent": {
+            "selector": "[role=\"dialog\"]",
+            "textFilter": "Deine Datenschutz-Einstellungen",
+            "displayFilter": true
+          },
+          "target": {
+            "selector": "button",
+            "textFilter": "Ablehnen",
+            "displayFilter": true
+          }
+        }
+      }
+    ],
+    "methods": [
+      {
+        "name": "DO_CONSENT",
+        "action": {
+          "type": "click",
+          "parent": {
+            "selector": "[role=\"dialog\"]",
+            "textFilter": "Deine Datenschutz-Einstellungen",
+            "displayFilter": true
+          },
+          "target": {
+            "selector": "button",
+            "textFilter": "Ablehnen",
+            "displayFilter": true
+          }
+        }
+      }
+    ]
   }
 }
+
